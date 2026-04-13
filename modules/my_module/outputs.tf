@@ -1,3 +1,3 @@
 output "resource_name" {
-  value = var.name
+  value = "updated-${var.name}"
 }
